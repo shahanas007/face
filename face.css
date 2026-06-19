@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.face{
+    height: 550px;
+    width: 550px;
+    box-shadow:rgb(0, 0, 0) 0px 0px 10px 5px,rgb(19, 5, 5) 0px 0px 10px 5px;
+    border-radius: 50%;
+    background-color: rgba(163, 108, 4, 0.849);
+    position: relative;
+}
+.eye{
+    height: 85px;
+    width: 75px;
+    background-color:white;
+    position: absolute;
+    top: 150px;
+    left:125px;
+    border-radius: 85px;
+}
+.right{
+    left: 350px;
+}
+.inner-eye{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.mouth{
+    height: 100px;
+    width: 200px;
+    background-color: black;
+    position: absolute;
+    top: 350px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 0px 0px 100px 100px;
+}
